@@ -65,8 +65,8 @@ file(GLOB TEST_SRC_FILES "${CMAKE_SOURCE_DIR}/tests/*.cpp")
 add_executable(unit_tests "${TEST_SRC_FILES}")
 target_link_libraries(unit_tests PRIVATE
     ${PROJECT_NAME}_imp
-    GTest::GTest
-    GTest::Main
+    GTest::gtest
+    GTest::gtest_main
     STDEXEC::stdexec
     sfml-graphics sfml-window sfml-system)
 
